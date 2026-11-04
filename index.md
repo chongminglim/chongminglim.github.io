@@ -14,21 +14,12 @@ layout: default
 <h2>Articles and Book Chapters</h2>
 <ol>
 <li><details>
-<summary>2027 (Forthcoming). Preservation and Recognition. <em>Ethics</em>. 
+<summary>2027 (Forthcoming). Preservation and Recognition. <em>Ethics</em> 137(2). 
 <font color="#267CB9">[Abstract]</font>
 <a href="https://" target="_blank" rel="noopener noreferrer">[PDF]</a>
 <a href="https://" target="_blank" rel="noopener noreferrer">[Link]</a>
 </summary>
 <p>I decompose the challenge of public preservation – concerning whether public funds may be used to preserve cultural artefacts – into three distinct challenges, each of which comprise further specific problems. I then argue that communities need to accord collective recognition to the participants of a plurality of cultures, and have reason to undertake public preservation in order to do so.</p>
-</details></li><p></p>
-
-<li><details>
-<summary>2026 (Forthcoming). Demarcating disobedience. <em>South Atlantic Quarterly</em>. 
-<font color="#267CB9">[Abstract]</font>
-<a href="https://www.dropbox.com/scl/fi/u6bovee8bdaq22mxaa6zt/Lim-2026-SAQ.pdf?rlkey=qam72u1sypljueu431itbhsa3&st=nsm1q823&dl=0" target="_blank" rel="noopener noreferrer">[PDF]</a>
-<a href="https://" target="_blank" rel="noopener noreferrer">[Link]</a>
-</summary>
-<p>Many political philosophers and theorists argue that acts of political disobedience have a special status or cachet, and thus should be treated differently – more sympathetically. This defense of disobedience generates a demand for dissidents who engage in such acts (“disobedients”) to differentiate themselves from mere criminals. According to an influential view, disobedients must act in constrained ways that communicate to their audience that their actions are motivated by conscientious convictions or considered judgments about the injustice against which they protest. This view is, however, unable to deliver plausible verdicts about the actions of disobedients in deeply non-ideal societies – in which the social meaning of the actions of members of marginalized groups are systematically distorted, or in which there is no tolerance for law-violation in general. In response to these difficulties, this article defends a contextualist view of demarcating political disobedience, which relies on the relationship between an act of law-violation and collective action. Specifically, an act of law-violation is one of political disobedience if a collective claims it as an act that contributes to its goal of enacting social change, and if the law-violator assents to such a claim.</p>
 </details></li><p></p>
 
 <li><details>
@@ -41,7 +32,16 @@ layout: default
 </details></li><p></p>
 
 <li><details>
-<summary>2026. Civil disobedience and state anxiety. <em>British Journal of Political Science</em>. 
+<summary>2026. Demarcating disobedience. <em>South Atlantic Quarterly</em> 125(4): 697–714. 
+<font color="#267CB9">[Abstract]</font>
+<a href="https://www.dropbox.com/scl/fi/u6bovee8bdaq22mxaa6zt/Lim-2026-SAQ.pdf?rlkey=qam72u1sypljueu431itbhsa3&st=nsm1q823&dl=0" target="_blank" rel="noopener noreferrer">[PDF]</a>
+<a href="https://read.dukeupress.edu/south-atlantic-quarterly/article/doi/10.1215/00382876-12619924/413893/Demarcating-Disobedience?guestAccessKey=9b76c97a-966b-4011-b055-07f972b751b9" target="_blank" rel="noopener noreferrer">[Link]</a>
+</summary>
+<p>Many political philosophers and theorists argue that acts of political disobedience have a special status or cachet, and thus should be treated differently – more sympathetically. This defense of disobedience generates a demand for dissidents who engage in such acts (“disobedients”) to differentiate themselves from mere criminals. According to an influential view, disobedients must act in constrained ways that communicate to their audience that their actions are motivated by conscientious convictions or considered judgments about the injustice against which they protest. This view is, however, unable to deliver plausible verdicts about the actions of disobedients in deeply non-ideal societies – in which the social meaning of the actions of members of marginalized groups are systematically distorted, or in which there is no tolerance for law-violation in general. In response to these difficulties, this article defends a contextualist view of demarcating political disobedience, which relies on the relationship between an act of law-violation and collective action. Specifically, an act of law-violation is one of political disobedience if a collective claims it as an act that contributes to its goal of enacting social change, and if the law-violator assents to such a claim.</p>
+</details></li><p></p>
+
+<li><details>
+<summary>2026. Civil disobedience and state anxiety. <em>British Journal of Political Science</em> 56(e15): 1-14. 
 <font color="#267CB9">[Abstract]</font>
 <a href="https://www.dropbox.com/scl/fi/wxrvfbgrgn05i37zywxvo/Lim-2026-BJPS.pdf?rlkey=tdbap3mdg3kkqgizcs6eg7bf5&st=1gzaizt3&dl=0" target="_blank" rel="noopener noreferrer">[PDF]</a>
 <a href="https://doi.org/10.1017/S0007123425101312" target="_blank" rel="noopener noreferrer">[Link]</a>
