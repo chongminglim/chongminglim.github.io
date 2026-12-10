@@ -16,8 +16,7 @@ layout: default
 <li><details>
 <summary>2027 (Forthcoming). Preservation and Recognition. <em>Ethics</em> 137(2). 
 <font color="#267CB9">[Abstract]</font>
-<a href="https://" target="_blank" rel="noopener noreferrer">[PDF]</a>
-<a href="https://" target="_blank" rel="noopener noreferrer">[Link]</a>
+<a href="https://www.dropbox.com/scl/fi/7u6fw023p9i4j8arm73py/Lim-2027-Ethics.pdf?rlkey=jrd3v2xqs038r9a3hbn5saidc&st=dc298uze&dl=0" target="_blank" rel="noopener noreferrer">[PDF]</a>
 </summary>
 <p>I decompose the challenge of public preservation – concerning whether public funds may be used to preserve cultural artefacts – into three distinct challenges, each of which comprise further specific problems. I then argue that communities need to accord collective recognition to the participants of a plurality of cultures, and have reason to undertake public preservation in order to do so.</p>
 </details></li><p></p>
