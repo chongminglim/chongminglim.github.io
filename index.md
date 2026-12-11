@@ -14,20 +14,18 @@ layout: default
 <h2>Articles and Book Chapters</h2>
 <ol>
 <li><details>
+<summary>2027 (Forthcoming). Public commemoration and remembrance. In <em>The Oxford Handbook of Philosophy of Memory</em>, eds. Andre Sant’Anna and Carl F. Craver. Oxford University Press.
+<font color="#267CB9">[Abstract]</font>
+</summary>
+<p>Public commemorative artefacts (including public monuments) typically mark out some historical subject – typically, a person or an event – as important for a community to remember. This chapter surveys the budding literature on the historical character of public commemorative artefacts. First, it details three typical aims of public commemorative artefacts as they pertain to public remembrance. They declare the importance of some historical subject, impart ethical or political lessons, and foster community identity that is grounded in shared remembrance of the past. Next, it outlines two common problems with public commemorative artefacts. They can present incomplete or distorted accounts of history, and lead people to abdicate responsibility for the past. The chapter proposes an account of democratic public historiography that addresses the problems with public commemorative artefacts.</p>
+</details></li><p></p>
+
+<li><details>
 <summary>2027 (Forthcoming). Preservation and Recognition. <em>Ethics</em> 137(2). 
 <font color="#267CB9">[Abstract]</font>
 <a href="https://www.dropbox.com/scl/fi/7u6fw023p9i4j8arm73py/Lim-2027-Ethics.pdf?rlkey=jrd3v2xqs038r9a3hbn5saidc&st=dc298uze&dl=0" target="_blank" rel="noopener noreferrer">[PDF]</a>
 </summary>
 <p>I decompose the challenge of public preservation – concerning whether public funds may be used to preserve cultural artefacts – into three distinct challenges, each of which comprise further specific problems. I then argue that communities need to accord collective recognition to the participants of a plurality of cultures, and have reason to undertake public preservation in order to do so.</p>
-</details></li><p></p>
-
-<li><details>
-<summary>2026 (Forthcoming). Public commemoration and remembrance. In <em>The Oxford Handbook of Philosophy of Memory</em>, eds. Andre Sant’Anna and Carl F. Craver. Oxford University Press.
-<font color="#267CB9">[Abstract]</font>
-<a href="https://" target="_blank" rel="noopener noreferrer">[PDF]</a>
-<a href="https://" target="_blank" rel="noopener noreferrer">[Link]</a>
-</summary>
-<p>Public commemorative artefacts (including public monuments) typically mark out some historical subject – typically, a person or an event – as important for a community to remember. This chapter surveys the budding literature on the historical character of public commemorative artefacts. First, it details three typical aims of public commemorative artefacts as they pertain to public remembrance. They declare the importance of some historical subject, impart ethical or political lessons, and foster community identity that is grounded in shared remembrance of the past. Next, it outlines two common problems with public commemorative artefacts. They can present incomplete or distorted accounts of history, and lead people to abdicate responsibility for the past. The chapter proposes an account of democratic public historiography that addresses the problems with public commemorative artefacts.</p>
 </details></li><p></p>
 
 <li><details>

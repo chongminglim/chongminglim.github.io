@@ -20,7 +20,7 @@ layout: default
 (2025-present) Book Reviews Editor, Journal of Applied Philosophy<br>
 
 <h2>Awards & Fellowships</h2>
-(2026) <a href="https://mindassociation.org/mind-fellows/" target="_blank" rel="noreferrer noopener">Mind Association Research Fellowship</a><br>
+(2026-2027) <a href="https://mindassociation.org/mind-fellows/" target="_blank" rel="noreferrer noopener">Mind Association Research Fellowship</a><br>
 (2026) <a href="https://bpa.ac.uk/prizes2026/" target="_blank" rel="noreferrer noopener">British Philosophical Association Early Career Research Prize in Philosophy</a><br>
 (2025) <a href="https://www.thebritishacademy.ac.uk/prizes-medals/brian-barry-prize-political-science/" target="_blank" rel="noreferrer noopener">British Academy Brian Barry Prize in Political Science</a><br>
 (2025) <a href="https://academic.oup.com/pages/early-career-researcher-first-book-prize/winners" target="_blank" rel="noreferrer noopener">Oxford University Press Early Career Researcher First Book Prize</a><br>
